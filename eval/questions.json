@@ -1,0 +1,18 @@
+[
+ {"id": "f01", "type": "fact", "q": "KO 第四季有機營收成長多少？銷量呢？", "expect": ["5", "1"]},
+ {"id": "f02", "type": "fact", "q": "KO 第四季的 price/mix 為什麼只有 1%？", "expect": ["4", "3", "1"]},
+ {"id": "f03", "type": "fact", "q": "PG 這一季有機銷售為什麼持平？", "expect": ["1"]},
+ {"id": "f04", "type": "fact", "q": "PG 北美銷量下滑，有多少是基期造成的？", "expect": ["3", "2"]},
+ {"id": "f05", "type": "fact", "q": "WMT 第四季營收成長多少？電商呢？", "expect": ["4.9", "24"]},
+ {"id": "f06", "type": "fact", "q": "WMT 的廣告和會員收入成長多少？", "expect": ["37", "15"]},
+ {"id": "f07", "type": "fact", "q": "KO 對明年的有機營收指引是多少？", "expect": ["4", "5"]},
+ {"id": "f08", "type": "fact", "q": "KMB 第四季的 volume/mix 成長多少？", "expect": ["1.7"]},
+ {"id": "f09", "type": "fact", "q": "PG 預期關稅會增加多少成本？", "expect": ["500"]},
+ {"id": "f10", "type": "fact", "q": "KHC 的品牌投資有多少？用在哪裡？", "expect": ["600"]},
+ {"id": "c01", "type": "concept", "q": "price/mix 是什麼？為什麼會是負的？", "expect": []},
+ {"id": "c02", "type": "concept", "q": "什麼是基期效應？", "expect": []},
+ {"id": "c03", "type": "concept", "q": "有機成長和總營收成長差在哪？", "expect": []},
+ {"id": "g01", "type": "gap", "q": "Kraft Heinz Q3 2025 organic sales", "expect": []},
+ {"id": "g02", "type": "gap", "q": "AAPL 上一季營收成長多少？", "expect": []},
+ {"id": "g03", "type": "gap", "q": "NVDA 的毛利率是多少？", "expect": []}
+]
